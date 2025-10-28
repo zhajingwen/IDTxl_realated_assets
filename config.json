@@ -1,0 +1,43 @@
+{
+  "data_source": {
+    "api_base_url": "https://api.hyperliquid.xyz",
+    "timeout": 30,
+    "max_retries": 3,
+    "retry_delay": 1
+  },
+  "data_processing": {
+    "min_price": 0.001,
+    "min_volume": 10000,
+    "max_tokens": 30,
+    "time_hours": 72,
+    "correlation_threshold": 0.6,
+    "te_threshold": 0.05
+  },
+  "network_analysis": {
+    "cmi_estimator": "PythonKraskovCMI",
+    "max_lag_sources": 6,
+    "min_lag_sources": 1,
+    "max_lag_target": 3,
+    "tau_sources": 1,
+    "tau_target": 1,
+    "n_perm_max_stat": 50,
+    "n_perm_min_stat": 50,
+    "n_perm_omnibus": 100,
+    "fdr_alpha": 0.05,
+    "kraskov_k": 4,
+    "num_threads": "USE_ALL"
+  },
+  "visualization": {
+    "figure_size": [15, 10],
+    "dpi": 300,
+    "style": "whitegrid",
+    "color_palette": "viridis",
+    "network_layout": "spring"
+  },
+  "output": {
+    "save_plots": true,
+    "save_data": true,
+    "save_report": true,
+    "log_level": "INFO"
+  }
+}
